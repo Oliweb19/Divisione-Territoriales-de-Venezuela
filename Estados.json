@@ -1,0 +1,102 @@
+{
+  "code": 200,
+  "message": "lista Entidad...!",
+  "data": [
+    {
+      "cod_entidad_ine": "01",
+      "entidad_ine": "DISTRITO CAPITAL"
+    },
+    {
+      "cod_entidad_ine": "02",
+      "entidad_ine": "AMAZONAS"
+    },
+    {
+      "cod_entidad_ine": "03",
+      "entidad_ine": "ANZOATEGUI"
+    },
+    {
+      "cod_entidad_ine": "04",
+      "entidad_ine": "APURE"
+    },
+    {
+      "cod_entidad_ine": "05",
+      "entidad_ine": "ARAGUA"
+    },
+    {
+      "cod_entidad_ine": "06",
+      "entidad_ine": "BARINAS"
+    },
+    {
+      "cod_entidad_ine": "07",
+      "entidad_ine": "BOLIVAR"
+    },
+    {
+      "cod_entidad_ine": "08",
+      "entidad_ine": "CARABOBO"
+    },
+    {
+      "cod_entidad_ine": "09",
+      "entidad_ine": "COJEDES"
+    },
+    {
+      "cod_entidad_ine": "10",
+      "entidad_ine": "DELTA AMACURO"
+    },
+    {
+      "cod_entidad_ine": "11",
+      "entidad_ine": "FALCON"
+    },
+    {
+      "cod_entidad_ine": "12",
+      "entidad_ine": "GUARICO"
+    },
+    {
+      "cod_entidad_ine": "13",
+      "entidad_ine": "LARA"
+    },
+    {
+      "cod_entidad_ine": "14",
+      "entidad_ine": "MERIDA"
+    },
+    {
+      "cod_entidad_ine": "15",
+      "entidad_ine": "BOLIVARIANO DE MIRANDA"
+    },
+    {
+      "cod_entidad_ine": "16",
+      "entidad_ine": "MONAGAS"
+    },
+    {
+      "cod_entidad_ine": "17",
+      "entidad_ine": "NUEVA ESPARTA"
+    },
+    {
+      "cod_entidad_ine": "18",
+      "entidad_ine": "PORTUGUESA"
+    },
+    {
+      "cod_entidad_ine": "19",
+      "entidad_ine": "SUCRE"
+    },
+    {
+      "cod_entidad_ine": "20",
+      "entidad_ine": "TACHIRA"
+    },
+    {
+      "cod_entidad_ine": "21",
+      "entidad_ine": "TRUJILLO"
+    },
+    {
+      "cod_entidad_ine": "22",
+      "entidad_ine": "YARACUY"
+    },
+    {
+      "cod_entidad_ine": "23",
+      "entidad_ine": "ZULIA"
+    },
+    {
+      "cod_entidad_ine": "24",
+      "entidad_ine": "LA GUAIRA"
+    }
+  ]
+}

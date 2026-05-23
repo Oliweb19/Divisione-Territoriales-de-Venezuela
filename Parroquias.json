@@ -1,0 +1,5223 @@
+{
+  "version": 1,
+  "byEntidad": {
+    "10": {
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN JOSE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JOSE VIDAL MARCANO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JUAN MILLAN"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LEONARDO RUIZ PINEDA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MARISCAL ANTONIO JOSE DE SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MONSEÑOR ARGIMIRO GARCIA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "SAN RAFAEL"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "VIRGEN DEL VALLE"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CURIAPO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALMIRANTE LUIS BRION"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "FRANCISCO ANICETO LUGO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "MANUEL RENAUD"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "PADRE BARRAL"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "SANTOS DE ABELGAS"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "IMATACA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JUAN BAUTISTA ARISMENDI"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "MANUEL PIAR"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "ROMULO GALLEGOS"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PEDERNALES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LUIS BELTRAN PRIETO FIGUEROA"
+        }
+      ]
+    },
+    "11": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CHURUGUARA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AGUA LARGA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "EL PAUJI"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "INDEPENDENCIA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MAPARARI"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "JACURA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AGUA LINDA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "ARAURIMA"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LOS TAQUES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JUDIBANA"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MENE DE MAUROA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CASIGUA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN FELIX"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN ANTONIO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN GABRIEL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA ANA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUZMAN GUILLERMO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MITARE"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "RIO SECO"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "SABANETA"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CHICHIRIVICHE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOCA DE TOCUYO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "TOCUYO DE LA COSTA"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL PALMASOLA)"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CABURE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "COLINA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CURIMAGUA"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PIRITU"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN JOSE DE LA COSTA"
+        }
+      ],
+      "19": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL MIRIMIRE)"
+        }
+      ],
+      "20": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "TUCACAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOCA DE AROA"
+        }
+      ],
+      "21": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PECAYA"
+        }
+      ],
+      "22": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL TOCOPERO)"
+        }
+      ],
+      "23": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTA CRUZ DE BUCARAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL CHARAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LAS VEGAS DEL TUY"
+        }
+      ],
+      "24": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URUMACO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BRUZUAL"
+        }
+      ],
+      "25": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PUERTO CUMAREBO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA CIENAGA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA SOLEDAD"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PUEBLO CUMAREBO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "ZAZARIDA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN JUAN DE LOS CAYOS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAPADARE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA PASTORA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LIBERTADOR"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LA VELA DE CORO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ACURIGUA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GUAIBACOA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LAS CALDERAS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MACORUCA"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CARIRUBANA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NORTE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PUNTA CARDON"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA ANA"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN LUIS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARACUA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA PEÑA"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PUEBLO NUEVO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ADICORA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "BARAIVED"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "BUENA VISTA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "JADACAQUIVA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MORUY"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "ADAURE"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "EL HATO"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "EL VINCULO"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL DABAJURO)"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL YARACAL)"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PEDREGAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AGUA CLARA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "AVARIA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PIEDRA GRANDE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "PURURECHE"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPATARIDA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BARIRO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "BOROJO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUAJIRO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SEQUE"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "ZAZARIDA"
+        }
+      ]
+    },
+    "12": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ORTIZ"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN FRANCISCO DE TIZNADO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN JOSE DE TIZNADO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN LORENZO DE TIZNADO"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL TUCUPIDO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN RAFAEL DE LAYA"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SAN JUAN DE LOS MORROS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CANTAGALLO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PARAPARA"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN JOSE DE GUARIBE"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SANTA MARIA DE IPIRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALTAMIRA"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ZARAZA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN JOSE DE UNARE"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CHAGUARAMAS"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL SOCORRO"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL CAMAGUAN"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PUERTO MIRANDA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "UVERITO"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SAN GERONIMO DE GUAYABAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAZORLA"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL LAS MERCEDES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CABRUTA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA RITA DE MANAPIRE"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL EL SOMBRERO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SOSA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL CALABOZO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL CALVARIO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "EL RASTRO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUARDATINAJAS"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL VALLE DE LA PASCUA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ESPINO"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ALTAGRACIA DE ORITUCO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LEZAMA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LIBERTAD DE ORITUCO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PASO REAL DE MACAIRA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN FRANCISCO DE MACAIRA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "SAN RAFAEL DE ORITUCO"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "SOUBLETTE"
+        }
+      ]
+    },
+    "13": {
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SARARE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BURIA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GUSTAVO VEGAS LEON"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BOLIVAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANZOATEGUI"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GUARICO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "HILARIO LUNA Y LUNA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "HUMOCARO ALTO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "HUMOCARO BAJO"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "LA CANDELARIA"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "MORAN"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "JUAN BAUTISTA RODRIGUEZ"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CUARA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "DIEGO DE LOZADA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PARAISO DE SAN JOSE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN MIGUEL"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "TINTORERO"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "JOSE BERNARDO DORANTE"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "CORONEL MARIANO PERAZA"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SIQUISIQUE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MOROTURO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN MIGUEL"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "XAGUAS"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CABUDARE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JOSE GREGORIO BASTIDAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "AGUA VIVA"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "FREITEZ"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JOSE MARIA BLANCO"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CATEDRAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CONCEPCION"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "EL CUJI"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "JUAN DE VILLEGAS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SANTA ROSA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "TAMACA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "UNION"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "AGUEDO FELIPE ALVARADO"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "BUENA VISTA"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "JUAREZ"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PIO TAMAYO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "QUEBRADA HONDA DE GUACHE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "YACAMBU"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "TRINIDAD SAMUEL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANTONIO DIAZ"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CAMACARO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CASTAÑEDA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "CECILIO ZUBILLAGA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "CHIQUINQUIRA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "EL BLANCO"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "ESPINOZA DE LOS MONTEROS"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "LARA"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "LAS MERCEDES"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "MANUEL MORILLO"
+        },
+        {
+          "cod_parroquia_ine": "12",
+          "parroquia_ine": "MONTAÑA VERDE"
+        },
+        {
+          "cod_parroquia_ine": "13",
+          "parroquia_ine": "MONTES DE OCA"
+        },
+        {
+          "cod_parroquia_ine": "14",
+          "parroquia_ine": "TORRES"
+        },
+        {
+          "cod_parroquia_ine": "16",
+          "parroquia_ine": "REYES VARGAS"
+        },
+        {
+          "cod_parroquia_ine": "17",
+          "parroquia_ine": "ALTAGRACIA"
+        }
+      ]
+    },
+    "14": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL JULIO CEAR SALAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PALMIRA"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL JUSTO BRICEÑO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN CRISTOBAL DE TORONDOY"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ANTONIO SPINETTI DINI"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARIAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CARACCIOLO PARRA PEREZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "DOMINGO PEÑA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "EL LLANO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "GONZALO PICON FEBRES"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "JACINTO PLAZA"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "JUAN RODRIGUEZ SUAREZ"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "LASSO DE LA VEGA"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "MARIANO PICON SALAS"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "MILLA"
+        },
+        {
+          "cod_parroquia_ine": "12",
+          "parroquia_ine": "OSUNA RODRIGUEZ"
+        },
+        {
+          "cod_parroquia_ine": "13",
+          "parroquia_ine": "SAGRARIO"
+        },
+        {
+          "cod_parroquia_ine": "14",
+          "parroquia_ine": "EL MORRO"
+        },
+        {
+          "cod_parroquia_ine": "15",
+          "parroquia_ine": "LOS NEVADOS"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL MIRANDA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANDRE ELOY BLANCO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA VENTA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PIÑANGO"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL OBISPO RAMOS DE LORA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ELOY PAREDES"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN RAFAEL DE ALCAZAR"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SANTA MARIA DE CAPARO)"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL PUEBLO LLANO)"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL RANGEL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CACUTE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA TOMA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "MUCURUBA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN RAFAEL"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL RIVAS DAVILA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "GERONIMO MALDONADO"
+        }
+      ],
+      "19": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL TABAY)"
+        }
+      ],
+      "20": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CHIGUARA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "ESTANQUES"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LA TRAMPA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "PUEBLO NUEVO DEL SUR"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "SAN JUAN"
+        }
+      ],
+      "21": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL AMPARO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL LLANO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN FRANCISCO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "TOVAR"
+        }
+      ],
+      "22": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL TULIO FEBRES CORDERO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "INDEPENDENCIA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MARIA DE LA CONCEPCION PALACIOS BLANCO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA APOLONIA"
+        }
+      ],
+      "23": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ZEA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAÑO EL TIGRE"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ARICAGUA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN ANTONIO"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PRESIDENTE BETANCOURT"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PRESIDENTE PAEZ"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PRESIDENTE ROMULO GALLEGOS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GABRIEL PICON GONZALEZ"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "HECTOR AMABLE MORA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "JOSE NUCETE SARDI"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "PULIDO MENDEZ"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL GUARAQUE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MESA DE QUINTERO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "RIO NEGRO"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL CARDENAL QUINTERO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LAS PIEDRAS"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "FERNANDEZ PENA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MATRIZ"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MONTALBAN"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "ACEQUIAS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "JAJI"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "LA MESA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "SAN JOSE DEL SUR"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL LA AZULITA)"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ANTONIO PINTO SALINAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MESA BOLIVAR"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MESA DE LAS PALMAS"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL CARACCIOLO PARRA OLMEDO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "FLORENCIO RAMIREZ"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ARZOBISPO CHACON"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAPURI"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CHACANTA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "EL MOLINO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "GUAIMARAL"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MUCUTUY"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "MUCUCHACHI"
+        }
+      ]
+    },
+    "15": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LOS TEQUES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALTAGRACIA DE LA MONTAÑA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CECILIO ACOSTA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "EL JARILLO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "PARACOTOS"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "SAN PEDRO"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "TACATA"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTA TERESA DEL TUY"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL CARTANAL"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "OCUMARE DEL TUY"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA DEMOCRACIA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA BARBARA"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN ANTONIO DE LOS ALTOS"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "RIO CHICO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL GUAPO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "TACARIGUA DE LA LAGUNA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PAPARO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN FERNANDO DEL GUAPO"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTA LUCIA"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CUPIRA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MACHURUCUTO"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "GUARENAS"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN FRANCISCO DE YARE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN ANTONIO DE YARE"
+        }
+      ],
+      "19": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PETARE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAUCAGÜITA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "FILA DE MARICHES"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LA DOLORITA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "LEONCIO MARTINEZ"
+        }
+      ],
+      "20": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CUA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NUEVA CUA"
+        }
+      ],
+      "21": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "GUATIRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOLIVAR"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL HATILLO"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CARRIZAL"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN JOSE DE BARLOVENTO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CUMBO"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "HIGUEROTE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CURIEPE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "TACARIGUA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAUCAGUA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARAGÜITA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "AREVALO GONZALEZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CAPAYA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "EL CAFE"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MARIZAPA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "PANAQUIRE"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "RIBAS"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BARUTA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL CAFETAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LAS MINAS DE BARUTA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CHARALLAVE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LAS BRISAS"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MAMPORAL"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CHACAO"
+        }
+      ]
+    },
+    "16": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PUNCERES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CACHIPO"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SANTA BARBARA)"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SOTILLO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LOS BARRANCOS DE FAJARDO"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL URACOA)"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL LIBERTADOR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CHAGUARAMAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LAS ALHUACAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "TABASCA"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL CEDEÑO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AREO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN FELIX"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "VIENTO FRESCO"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ACOSTA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN FRANCISCO"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL CARIPITO)"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL CARIPE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL GUACHARO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA GUANOTA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SABANA DE PIEDRA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN AGUSTIN"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "TERESEN"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL MATURIN"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALTO DE LOS GODOS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "BOQUERON"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LAS COCUIZAS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN SIMON"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "SANTA CRUZ"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "EL COROZO"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "EL FURRIAL"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "JUSEPIN"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "LA PICA"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "SAN VICENTE"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL AGUASAY)"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PIAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "APARICIO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CHAGUARAMAL"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "EL PINTO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "GUANAGUANA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "LA TOSCANA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "TAGUAYA"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL EZEQUIEL ZAMORA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL TEJERO"
+        }
+      ]
+    },
+    "17": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL TUBORES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LOS BARALES"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL VILLALBA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "VICENTE FUENTES"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL LA PLAZA DE PARAGUACHI)"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL LA ASUNCION)"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL MARCANO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ADRIAN"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL MANEIRO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AGUIRRE"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL GARCIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "FRANCISCO FAJARDO"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL GOMEZ"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOLIVAR"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GUEVARA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "MATASIETE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SUCRE"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL PORLAMAR)"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PENINSULA DE MACANAO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN FRANCISCO"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL DIAZ"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ZABALA"
+        }
+      ]
+    },
+    "18": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SAN GENARO DE BOCONOITO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANTOLIN TOVAR"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SAN RAFAEL DE ONOTO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SANTA FE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "THERMO MORLES"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SANTA ROSALIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "FLORIDA"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CONCEPCION"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN RAFAEL DE PALO ALZADO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "UVENCIO ANTONIO VELASQUEZ"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN JOSE DE SAGUAZ"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "VILLA ROSA"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL TUREN"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CANELONES"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA CRUZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN ISIDRO LABRADOR"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ESTELLER"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "UVERAL"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL GUANARE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CORDOBA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN JOSE DE LA MONTAÑA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN JUAN DE GUANAGUANARE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "VIRGEN DE LA COROMOTO"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PAPELON"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAÑO DELGADITO"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL MONSEÑOR JOSE VICENTE DE UNDA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PEÑA BLANCA"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ARAURE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "RIO ACARIGUA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL AGUA BLANCA)"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PAEZ"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PAYARA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PIMPINELA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "RAMON PERAZA"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL GUANARITO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "TRINIDAD DE LA CAPILLA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "DIVINA PASTORA"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL OSPINO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "APARICION"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA ESTACION"
+        }
+      ]
+    },
+    "19": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "IRAPA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAMPO CLARO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MARABAL"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN ANTONIO DE IRAPA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SORO"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SAN ANTONIO DEL GOLFO)"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CUMANACOA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARENAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "ARICAGUA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "COCOLLAR"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN FERNANDO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "SAN LORENZO"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CARIACO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CATUARO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "RENDON"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA CRUZ"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SANTA MARIA"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ALTAGRACIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AYACUCHO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA INE"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "VALENTIN VALIENTE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN JUAN"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "RAUL LEONI"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "GRAN MARISCAL"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "G├╝IRIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BIDEAU"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CRISTOBAL COLON"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PUNTA DE PIEDRAS"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ARAYA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CHACOPATA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MANICUARE"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL PILAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL RINCON"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GENERAL FRANCISCO ANTONIO VASQUEZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUARA├║NOS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "TUNAPUICITO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "UNION"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "RIO CARIBE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANTONIO JOSE DE SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "EL MORRO DE PUERTO SANTO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PUERTO SANTO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN JUAN DE LAS GALDONAS"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "TUNAPUY"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAMPO ELIAS"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "YAGUARAPARO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL PAUJIL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LIBERTAD"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MARIÑO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ROMULO GALLEGOS"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BOLIVAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MACARAPANA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA CATALINA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA ROSA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SANTA TERESA"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL MARIG├╝ITAR)"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN JOSE DE AEROCUAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "TAVERA ACOSTA"
+        }
+      ]
+    },
+    "20": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL PALMIRA)"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "INDEPENDENCIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JUAN GERMAN ROSCIO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "ROMAN CARDENAS"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "JAUREGUI"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EMILIO CONSTANTINO GUERRERO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MONSEÑOR MIGUEL ANTONIO SALAS"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL EL COBRE)"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "JUNIN"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA PETROLEA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "QUINIMARI"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "BRAMON"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LIBERTAD"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CIPRIANO CASTRO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MANUEL FELIPE RUGELES"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LIBERTADOR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "DON EMETERIO OCHOA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "DORADAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN JOAQUIN DE NAVAY"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LOBATERA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CONSTITUCION"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL MICHELENA)"
+        }
+      ],
+      "19": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PANAMERICANO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA PALMITA"
+        }
+      ],
+      "20": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PEDRO MARIA UREÑA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NUEVA ARCADIA"
+        }
+      ],
+      "21": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL DELICIAS)"
+        }
+      ],
+      "22": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAMUEL DARIO MALDONADO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOCONO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "HERNANDEZ"
+        }
+      ],
+      "23": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LA CONCORDIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PEDRO MARIA MORANTES"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN JUAN BAUTISTA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN SEBASTIAN"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "DR. FRANCISCO ROMERO LOBO"
+        }
+      ],
+      "24": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SEBORUCO)"
+        }
+      ],
+      "25": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SAN SIMON)"
+        }
+      ],
+      "26": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ELEAZAR LOPEZ CONTRERAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN PABLO"
+        }
+      ],
+      "27": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SAN JOSECITO)"
+        }
+      ],
+      "28": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URIBANTE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CARDENAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JUAN PABLO PEÑALOZA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "POTOSI"
+        }
+      ],
+      "29": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL UMUQUENA)"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "FERNANDEZ FEO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALBERTO ADRIANI"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTO DOMINGO"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BOLIVAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PALOTAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JUAN VICENTE GOMEZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "ISAIAS MEDINA ANGARITA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SAN JOSE DE BOLIVAR)"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SANTA ANA)"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "AYACUCHO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "RIVAS BERTI"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN PEDRO DEL RIO"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL CORDERO)"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CARDENAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AMENODORO RANGEL LAMUS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA FLORIDA"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "GARCIA DE HEVIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOCA DE GRITA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JOSE ANTONIO PAEZ"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL LAS MESAS)"
+        }
+      ]
+    },
+    "21": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL DIVIDIVE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "AGUA SANTA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "AGUA CALIENTE"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "EL CENIZO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "VALERITA"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MONTE CARMELO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BUENA VISTA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA MARIA DEL HORCON"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MOTATAN"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL BAÑO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JALISCO"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PAMPAN"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "FLOR DE PATRIA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA PAZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA ANA"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "PAMPANITO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA CONCEPCION"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PAMPANITO II"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BETIJOQUE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA PUEBLITA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LOS CEDROS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "JOSE GREGORIO HERNANDEZ"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CARVAJAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANTONIO NICOLAS BRICEÑO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CAMPO ALEGRE"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "JOSE LEONARDO SUAREZ"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SABANA DE MENDOZA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL PARAISO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JUNIN"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "VALMORE RODRIGUEZ"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ANDRE LINARES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CHIQUINQUIRA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CRISTOBAL MENDOZA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CRUZ CARRILLO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MATRIZ"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MONSEÑOR CARRILLO"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "TRES ESQUINAS"
+        }
+      ],
+      "19": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LA QUEBRADA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CABIMBU"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JAJO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LA MESA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SANTIAGO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "TUÑAME"
+        }
+      ],
+      "20": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "JUAN IGNACIO MONTILLA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA BEATRIZ"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MERCEDES DIAZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN LUIS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "LA PUERTA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MENDOZA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAMPO ELIAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARNOLDO GABALDON"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL SOCORRO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANTONIO JOSE DE SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LOS CAPRICHOS"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SABANA GRANDE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CHEREGÜE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GRANADOS"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BOCONO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL CARMEN"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MOSQUEY"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "AYACUCHO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "BURBUSAY"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "GENERAL RIVAS"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "GUARAMACAL"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "VEGA DE GUARAMACAL"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "MONSEÑOR JAUREGUI"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "RAFAEL RANGEL"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "SAN MIGUEL"
+        },
+        {
+          "cod_parroquia_ine": "12",
+          "parroquia_ine": "SAN JOSE"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CARACHE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CUICAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA CONCEPCION"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PANAMERICANA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SANTA CRUZ"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ESCUQUE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA UNION"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SABANA LIBRE"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA RITA"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTA APOLONIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL PROGRESO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA CEIBA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "TRES DE FEBRERO"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CHEJENDE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARNOLDO GABALDON"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "BOLIVIA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CARRILLO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "CEGARRA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MANUEL SALVADOR ULLOA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "SAN JOSE"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTA ISABEL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARAGUANEY"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "EL JAGÜITO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LA ESPERANZA"
+        }
+      ]
+    },
+    "22": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PEÑA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN ANDRE"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SAN FELIPE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALBARICO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN JAVIER"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL GUAMA)"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL URACHICHE)"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL VEROES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL GUAYABO"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL AROA)"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL BORAURE)"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL NIRGUA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SALOM"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "TEMERLA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL YUMARE)"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL COCOROTE)"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SAN PABLO)"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL INDEPENDENCIA)"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SABANA DE PARRA)"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL BRUZUAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAMPO ELIAS"
+        }
+      ]
+    },
+    "23": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ALONSO DE OJEDA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LIBERTAD"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CAMPO LARA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "ELEAZAR LOPEZ CONTRERAS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "VENEZUELA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "EL DANTO"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LIBERTAD"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BARTOLOME DE LAS CASAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "RIO NEGRO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN JOSE DE PERIJA"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN RAFAEL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA SIERRITA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LAS PARCELAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LUIS DE VICENTE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MONSEÑOR MARCOS SERGIO GODOY"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "RICAURTE"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "TAMARE"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ANTONIO BORJAS ROMERO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOLIVAR"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CACIQUE MARA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CARACCIOLO PARRA PEREZ"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "CECILIO ACOSTA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "CRISTO DE ARANZA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "COQUIVACOA"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "CHIQUINQUIRA"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "FRANCISCO EUGENIO BUSTAMANTE"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "IDELFONSO VASQUEZ"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "JUANA DE ├ÜVILA"
+        },
+        {
+          "cod_parroquia_ine": "12",
+          "parroquia_ine": "LUIS HURTADO HIGUERA"
+        },
+        {
+          "cod_parroquia_ine": "13",
+          "parroquia_ine": "MANUEL DAGNINO"
+        },
+        {
+          "cod_parroquia_ine": "14",
+          "parroquia_ine": "OLEGARIO VILLALOBOS"
+        },
+        {
+          "cod_parroquia_ine": "15",
+          "parroquia_ine": "RAUL LEONI"
+        },
+        {
+          "cod_parroquia_ine": "16",
+          "parroquia_ine": "SANTA LUCIA"
+        },
+        {
+          "cod_parroquia_ine": "17",
+          "parroquia_ine": "VENANCIO PULGAR"
+        },
+        {
+          "cod_parroquia_ine": "18",
+          "parroquia_ine": "SAN ISIDRO"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ALTAGRACIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANA MARIA CAMPOS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "FARIA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN ANTONIO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SAN JOSE"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "JOSE ANTONIO CHAVES"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SINAMAICA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALTA GUAJIRA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "ELIAS SANCHEZ RUBIO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUAJIRA"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL ROSARIO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "DONALDO GARCIA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SIXTO ZAMBRANO"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN FRANCISCO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL BAJO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "DOMITILA FLORES"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "FRANCISCO OCHOA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "LOS CORTIJOS"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "MARCIAL HERNANDEZ"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "JOSE DOMINGO RUS"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTA RITA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL MENE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JOSE CENOVIO URRIBARRI"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PEDRO LUCAS URRIBARRI"
+        }
+      ],
+      "19": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MANUEL MANRIQUE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "RAFAEL MARIA BARALT"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "RAFAEL URDANETA"
+        }
+      ],
+      "20": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BOBURES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL BATEY"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GIBRALTAR"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "HERAS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MONSEÑOR ARTURO CELESTINO ALVAREZ"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "ROMULO GALLEGOS"
+        }
+      ],
+      "21": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LA VICTORIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "RAFAEL URDANETA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "RAUL CUENCA"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ENCONTRADOS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "UDON PEREZ"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "JESUS MARIA SEMPRUM"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BARI"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LA CONCEPCION"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JOSE RAMON YEPES"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MARIANO PARRA LEON"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN JOSE"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CONCEPCION"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANDRE BELLO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CHIQUINQUIRA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "EL CARMELO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "POTRERITOS"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "AMBROSIO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CARMEN HERRERA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GERMAN RIOS LINARES"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LA ROSA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "JORGE HERNANDEZ"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "ROMULO BETANCOURT"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "SAN BENITO"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "ARISTIDES CALVANI"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "PUNTA GORDA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ISLA DE TOAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MONAGAS"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN TIMOTEO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "GENERAL URDANETA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LIBERTADOR"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "MANUEL GUANIPA MATOS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MARCELINO BRICEÑO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "PUEBLO NUEVO"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SIMON RODRIGUEZ"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CARLOS QUEVEDO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "FRANCISCO JAVIER PULGAR"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "AGUSTIN CODAZZI"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN CARLOS DEL ZULIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MORALITO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA BARBARA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA CRUZ DEL ZULIA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "URRIBARRI"
+        }
+      ]
+    },
+    "24": {
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CARABALLEDA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CARAYACA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CARUAO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CATIA LA MAR"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "EL JUNKO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "LA GUAIRA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "MACUTO"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "MAIQUETIA"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "NAIGUATA"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "URIMARE"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "CARLOS SOUBLETTE"
+        }
+      ]
+    },
+    "01": {
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ALTAGRACIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANTIMANO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CANDELARIA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CARICUAO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "CATEDRAL"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "COCHE"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "EL JUNQUITO"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "EL PARAISO"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "EL RECREO"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "EL VALLE"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "LA PASTORA"
+        },
+        {
+          "cod_parroquia_ine": "12",
+          "parroquia_ine": "LA VEGA"
+        },
+        {
+          "cod_parroquia_ine": "13",
+          "parroquia_ine": "MACARAO"
+        },
+        {
+          "cod_parroquia_ine": "14",
+          "parroquia_ine": "SAN AGUSTIN"
+        },
+        {
+          "cod_parroquia_ine": "15",
+          "parroquia_ine": "SAN BERNARDINO"
+        },
+        {
+          "cod_parroquia_ine": "16",
+          "parroquia_ine": "SAN JOSE"
+        },
+        {
+          "cod_parroquia_ine": "17",
+          "parroquia_ine": "SAN JUAN"
+        },
+        {
+          "cod_parroquia_ine": "18",
+          "parroquia_ine": "SAN PEDRO"
+        },
+        {
+          "cod_parroquia_ine": "19",
+          "parroquia_ine": "SANTA ROSALIA"
+        },
+        {
+          "cod_parroquia_ine": "20",
+          "parroquia_ine": "SANTA TERESA"
+        },
+        {
+          "cod_parroquia_ine": "21",
+          "parroquia_ine": "SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "22",
+          "parroquia_ine": "23 DE ENERO"
+        }
+      ]
+    },
+    "02": {
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ALTO VENTUARI"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MEDIO VENTUARI"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL RIO NEGRO"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAMARIAPO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUAYAPO"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "UCATA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "YACAPANA"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "VICTORINO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "COMUNIDAD"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "HUACHAMACARE"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "FERNANDO GIRON TOVAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LUIS ALBERTO GOMEZ"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PARHUEÑA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PLATANILLAL"
+        }
+      ]
+    },
+    "03": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL JOSE GREGORIO MONAGAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PIAR"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN DIEGO DE CABRUTICA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA CLARA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "UVERITO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "ZUATA"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL LIBERTAD"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL CARITO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA INE"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL MANUEL EZEQUIEL BRUZUAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "GUANAPE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SABANA DE UCHIRE"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PEDRO MARIA FREITES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LIBERTADOR"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SANTA ROSA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "URICA"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL PIRITU"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN FRANCISCO"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL EL TIGRITO)"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SAN JUAN DE CAPISTRANO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BOCA DE CHAVEZ"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SANTA ANA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "PUEBLO NUEVO"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL CARMEN"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN CRISTOBAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "BERGANTIN"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "CAIGUA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "EL PILAR"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "NARICUAL"
+        }
+      ],
+      "19": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EDMUNDO BARRIOS"
+        }
+      ],
+      "20": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL SIR ARTHUR MC GREGOR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "TOMAS ALFARO CALATRAVA"
+        }
+      ],
+      "21": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL DIEGO BAUTISTA URBANEJA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL MORRO"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ARAGUA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CACHIPO"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL FERNANDO DE PENALVER"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN MIGUEL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SUCRE"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL GUANTA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CHORRERON"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL FRANCISCO DE MIRANDA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ATAPIRIRE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "BOCA DEL PAO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "EL PAO"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL JUAN MANUEL CAJIGAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN PABLO"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL FRANCISCO DEL CARMEN CARVAJAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SANTA BARBARA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL ANACO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SAN JOAQUIN"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "BUENA VISTA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "POZUELOS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CAPITAL PUERTO LA CRUZ"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAPITAL INDEPENDENCIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MAMO"
+        }
+      ]
+    },
+    "04": {
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA GUASDUALITO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARAMENDI"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "EL AMPARO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN CAMILO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "URDANETA"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA BRUZUAL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "MANTECAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "QUINTERO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN VICENTE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "RINCON HONDO"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA SAN JUAN DE PAYARA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CODAZZI"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CUNAVICHE"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA SAN FERNANDO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL RECREO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PEÑALVER"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN RAFAEL DE ATAMAICA"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA BIRUACA"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA ELORZA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA TRINIDAD"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA ACHAGUAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "APURITO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "EL YAGUAL"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUACHARA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MUCURITAS"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "QUESERAS DEL MEDIO"
+        }
+      ]
+    },
+    "05": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SAN SEBASTIAN)"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTIAGO MARIÑO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA AREVALO APONTE"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA CHUAO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "NO URBANA SAMAN DE GUERE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "NO URBANA ALFREDO PACHECO MIRANDA"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTOS MICHELENA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA TIARA"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA BELLA VISTA"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL LA COLONIA TOVAR)"
+        }
+      ],
+      "15": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URDANETA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA LAS PEÑITAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA SAN FRANCISCO DE CARA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "NO URBANA TAGUAY"
+        }
+      ],
+      "16": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ZAMORA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA MAGDALENO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA SAN FRANCISCO DE ASIS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "NO URBANA VALLES DE TUCUTUNEMO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "NO URBANA AUGUSTO MIJARES"
+        }
+      ],
+      "17": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "FRANCISCO LINARES ALCANTARA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA FRANCISCO DE MIRANDA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA MONSEÑOR FELICIANO GONZALEZ"
+        }
+      ],
+      "18": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL OCUMARE DE LA COSTA)"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN CASIMIRO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA GUIRIPA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA OLLAS DE CARAMACATE"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "NO URBANA VALLE MORIN"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SANTA CRUZ)"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA JUAN VICENTE BOLIVAR Y PONTE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "URBANA CASTOR NIEVES RIOS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA LAS GUACAMAYAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "NO URBANA PAO DE ZARATE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "NO URBANA ZUATA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL SAN MATEO)"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LIBERTADOR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA SAN MARTIN DE PORRES"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA CHORONI"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "URBANA LAS DELICIAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "URBANA MADRE MARIA DE SAN JOSE"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "URBANA JOAQUIN CRESPO"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "URBANA PEDRO JOSE OVALLES"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "URBANA JOSE CASANOVA GODOY"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "URBANA ANDRES ELOY BLANCO"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "URBANA LOS TACARIGUAS"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MARIO BRICEÑO IRAGORRY"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "URBANA CAÑA DE AZUCAR"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL EL CONSEJO)"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CAMATAGUA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA CARMEN DE CURA"
+        }
+      ]
+    },
+    "06": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LIBERTAD"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "DOLORES"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PALACIOS FAJARDO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA ROSA"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CIUDAD DE NUTRIAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL REGALO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PUERTO DE NUTRIAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA CATALINA"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL CANTON"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SANTA CRUZ DE GUACAS"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PUERTO VIVAS"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SANTA BARBARA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JOSE IGNACIO PUMAR"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PEDRO BRICEÑO MENDEZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "RAMON IGNACIO MENDEZ"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "TICOPORO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANDRES BELLO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NICOLAS PULIDO"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ARISMENDI"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "GUADARRAMA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA UNION"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SAN ANTONIO"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BARINAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALFREDO ARVELO LARRIVA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN SILVESTRE"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA INES"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SANTA LUCIA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "TORUNOS"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "EL CARMEN"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "ROMULO BETANCOURT"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "CORAZON DE JESUS"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "RAMON IGNACIO MENDEZ"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "ALTO BARINAS"
+        },
+        {
+          "cod_parroquia_ine": "12",
+          "parroquia_ine": "MANUEL PALACIO FAJARDO"
+        },
+        {
+          "cod_parroquia_ine": "13",
+          "parroquia_ine": "JUAN ANTONIO RODRIGUEZ DOMINGUEZ"
+        },
+        {
+          "cod_parroquia_ine": "14",
+          "parroquia_ine": "DOMINGA ORTIZ DE PAEZ"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BARINITAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALTAMIRA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "CALDERAS"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "OBISPOS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL REAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "LA LUZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LOS GUASIMITOS"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SABANETA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "RODRIGUEZ DOMINGUEZ"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CIUDAD BOLIVIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "IGNACIO BRICEÑO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JOSE FELIX RIBAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "PAEZ"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "BARRANCAS"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL SOCORRO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MASPARRITO"
+        }
+      ]
+    },
+    "07": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SECCION CAPITAL SUCRE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ARIPAO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "GUARATARO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LAS MAJADAS"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MOITACO"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL EL PALMAR)"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SECCION CAPITAL PIAR"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ANDRE ELOY BLANCO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "PEDRO COVA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SECCION CAPITAL ROSCIO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SALOM"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SECCION CAPITAL SIFONTES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "DALLA COSTA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN ISIDRO"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SECCION CAPITAL CEDENO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "ALTAGRACIA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "ASCENSION FARRERAS"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "GUANIAMO"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "LA URBANA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "PIJIGUAOS"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SECCION CAPITAL ANGOSTURA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "BARCELONETA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "SAN FRANCISCO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "SANTA BARBARA"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "AGUA SALADA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CATEDRAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "JOSE ANTONIO PAEZ"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "LA SABANITA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "MARHUANTA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "VISTA HERMOSA"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "ORINOCO"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "PANAPANA"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "ZEA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "CACHAMAY"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "CHIRICA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "DALLA COSTA"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "ONCE DE ABRIL"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "SIMON BOLIVAR"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "UNARE"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "UNIVERSIDAD"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "VISTA AL SOL"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "POZO VERDE"
+        },
+        {
+          "cod_parroquia_ine": "10",
+          "parroquia_ine": "YOCOIMA"
+        },
+        {
+          "cod_parroquia_ine": "11",
+          "parroquia_ine": "CINCO DE JULIO"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "NO TIENE PARROQUIA (CAPITAL EL CALLAO)"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SECCION CAPITAL GRAN SABANA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "IKABARU"
+        }
+      ]
+    },
+    "08": {
+      "10": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA NAGUANAGUA"
+        }
+      ],
+      "11": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA BARTOLOME SALOM"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "URBANA DEMOCRACIA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "URBANA FRATERNIDAD"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "URBANA GOAIGOAZA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "URBANA JUAN JOSE FLORES"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "URBANA UNION"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "NO URBANA BORBURATA"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "NO URBANA PATANEMO"
+        }
+      ],
+      "12": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA SAN DIEGO"
+        }
+      ],
+      "13": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA SAN JOAQUIN"
+        }
+      ],
+      "14": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA CANDELARIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "URBANA CATEDRAL"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "URBANA EL SOCORRO"
+        },
+        {
+          "cod_parroquia_ine": "04",
+          "parroquia_ine": "URBANA MIGUEL PEÑA"
+        },
+        {
+          "cod_parroquia_ine": "05",
+          "parroquia_ine": "URBANA RAFAEL URDANETA"
+        },
+        {
+          "cod_parroquia_ine": "06",
+          "parroquia_ine": "URBANA SAN BLAS"
+        },
+        {
+          "cod_parroquia_ine": "07",
+          "parroquia_ine": "URBANA SAN JOSE"
+        },
+        {
+          "cod_parroquia_ine": "08",
+          "parroquia_ine": "URBANA SANTA ROSA"
+        },
+        {
+          "cod_parroquia_ine": "09",
+          "parroquia_ine": "NO URBANA NEGRO PRIMERO"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA GÜIGÜE"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA BELEN"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA TACARIGUA"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA TOCUYITO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "URBANA INDEPENDENCIA"
+        }
+      ],
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA BEJUMA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA CANOABO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA SIMON BOLIVAR"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA LOS GUAYOS"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA MORON"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "NO URBANA URAMA"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA MONTALBAN"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA CIUDAD ALIANZA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "URBANA GUACARA"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "NO URBANA YAGUA"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA AGUAS CALIENTES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "URBANA MARIARA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "URBANA MIRANDA"
+        }
+      ]
+    },
+    "09": {
+      "01": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "COJEDES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JUAN DE MATA SUAREZ"
+        }
+      ],
+      "06": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "LIBERTAD DE COJEDES"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "EL AMPARO"
+        }
+      ],
+      "07": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "ROMULO GALLEGOS"
+        }
+      ],
+      "03": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL BAUL"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "SUCRE"
+        }
+      ],
+      "04": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "MACAPO"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "LA AGUADITA"
+        }
+      ],
+      "08": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "SAN CARLOS DE AUSTRIA"
+        },
+        {
+          "cod_parroquia_ine": "02",
+          "parroquia_ine": "JUAN ├ÜNGEL BRAVO"
+        },
+        {
+          "cod_parroquia_ine": "03",
+          "parroquia_ine": "MANUEL MANRIQUE"
+        }
+      ],
+      "09": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "GENERAL EN JEFE JOSE LAURENCIO SILVA"
+        }
+      ],
+      "05": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "EL PAO"
+        }
+      ],
+      "02": [
+        {
+          "cod_parroquia_ine": "01",
+          "parroquia_ine": "TINAQUILLO"
+        }
+      ]
+    }
+  }
+}

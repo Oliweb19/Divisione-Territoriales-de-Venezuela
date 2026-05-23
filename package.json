@@ -1,0 +1,14 @@
+{
+  "name": "division-territoriales-venezuela",
+  "version": "1.0.0",
+  "description": "Página para Estados, Municipios, Parroquias y Comunidades con respaldo offline",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "fetch-all": "node fetch-all.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.1.4",
+    "express": "^4.18.3"
+  }
+}

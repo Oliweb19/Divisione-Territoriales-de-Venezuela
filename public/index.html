@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divisiones Territoriales de Venezuela</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Divisiones Territoriales de Venezuela</h1>
+      <p>Consulta Estados, Municipios, Parroquias y Comunidades con respaldo offline.</p>
+    </header>
+
+    <main>
+      <section class="selectors">
+        <div class="field">
+          <label for="estado">Estado</label>
+          <select id="estado"><option value="">Cargando estados...</option></select>
+        </div>
+        <div class="field">
+          <label for="municipio">Municipio</label>
+          <select id="municipio" disabled><option value="">Seleccione un estado primero</option></select>
+        </div>
+        <div class="field">
+          <label for="parroquia">Parroquia</label>
+          <select id="parroquia" disabled><option value="">Seleccione un municipio primero</option></select>
+        </div>
+        <div class="field">
+          <label for="comunidad">Comunidad</label>
+          <select id="comunidad" disabled><option value="">Seleccione una parroquia primero</option></select>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="refresh">Actualizar datos</button>
+      </section>
+
+      <section class="status-box">
+        <div id="status" class="status"></div>
+      </section>
+
+      <section class="details">
+        <h2>Detalles</h2>
+        <div id="details">Seleccione un Estado para comenzar.</div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

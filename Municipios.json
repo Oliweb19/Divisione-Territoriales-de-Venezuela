@@ -1,0 +1,1515 @@
+{
+  "version": 2,
+  "byEntidad": {
+    "10": [
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "TUCUPITA"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANTONIO DIAZ"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "CASACOIMA"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "PEDERNALES"
+      }
+    ],
+    "11": [
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ACOSTA"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "COLINA"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "JACURA"
+      },
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "SILVA"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "CARIRUBANA"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "FALCON"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "PETIT"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "PALMASOLA"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "DABAJURO"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "PIRITU"
+      },
+      {
+        "cod_municipio_ine": "22",
+        "municipio_ine": "TOCOPERO"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "SAN FRANCISCO"
+      },
+      {
+        "cod_municipio_ine": "24",
+        "municipio_ine": "URUMACO"
+      },
+      {
+        "cod_municipio_ine": "25",
+        "municipio_ine": "ZAMORA"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "CACIQUE MANUARE"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "LOS TAQUES"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "MAUROA"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "MONSEÑOR ITURRIZA"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "DEMOCRACIA"
+      },
+      {
+        "cod_municipio_ine": "23",
+        "municipio_ine": "UNION"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "FEDERACION"
+      },
+      {
+        "cod_municipio_ine": "21",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "BUCHIVACOA"
+      }
+    ],
+    "12": [
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "CHAGUARAMAS"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "EL SOCORRO"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "JOSE FELIX RIVAS"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "SANTA MARIA DE IPIRE"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "CAMAGUAN"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "SAN JOSE DE GUARIBE"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "PEDRO ZARAZA"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "JUAN GERMAN ROSCIO"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "SAN GERONIMO DE GUAYABAL"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "LAS MERCEDES"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "JULIAN MELLADO"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "FRANCISCO DE MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "LEONARDO INFANTE"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "JOSE TADEO MONAGAS"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "ORTIZ"
+      }
+    ],
+    "13": [
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "SIMON PLANAS"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "MORAN"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "JIMENEZ"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "URDANETA"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "PALAVECINO"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "CRESPO"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "IRIBARREN"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANDRE ELOY BLANCO"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "TORRES"
+      }
+    ],
+    "14": [
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "RANGEL"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "ARICAGUA"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ALBERTO ADRIANI"
+      },
+      {
+        "cod_municipio_ine": "23",
+        "municipio_ine": "ZEA"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "OBISPO RAMOS DE LORA"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "PUEBLO LLANO"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "GUARAQUE"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "CARDENAL QUINTERO"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "JUSTO BRICEÑO"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "RIVAS DAVILA"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "CAMPO  ELIAS"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ANDRE BELLO"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "LIBERTADOR"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "ANTONIO PINTO  SALINAS"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "JULIO CEAR SALAS"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "PADRE NOGUERA"
+      },
+      {
+        "cod_municipio_ine": "21",
+        "municipio_ine": "TOVAR"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "CARACCIOLO PARRA OLMEDO"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "ARZOBISPO CHACON"
+      },
+      {
+        "cod_municipio_ine": "22",
+        "municipio_ine": "TULIO FEBRES CORDERO"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "SANTOS MARQUINA"
+      }
+    ],
+    "15": [
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "BOLIVARIANO GUAICAIPURO"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "PAEZ"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "BARUTA"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "BUROZ"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ACEVEDO"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "LANDER"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "CRISTOBAL ROJAS"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "PAZ CASTILLO"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "PLAZA"
+      },
+      {
+        "cod_municipio_ine": "21",
+        "municipio_ine": "ZAMORA"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "INDEPENDENCIA"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "CHACAO"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "SIMON BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "LOS SALIAS"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ANDRE BELLO"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "CARRIZAL"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "EL HATILLO"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "PEDRO  GUAL"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "BRION"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "URDANETA"
+      }
+    ],
+    "16": [
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "LIBERTADOR"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "SOTILLO"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "URACOA"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "CEDEÑO"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "SANTA BARBARA"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ACOSTA"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "CARIPE"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "MATURIN"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "AGUASAY"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "PIAR"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "EZEQUIEL ZAMORA"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "PUNCERES"
+      }
+    ],
+    "17": [
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "VILLALBA"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANTOLIN DEL CAMPO"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ARISMENDI"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "MARCANO"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "MANEIRO"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "GARCIA"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "GOMEZ"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "MARIÑO"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "PENINSULA DE MACANAO"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "TUBORES"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "DIAZ"
+      }
+    ],
+    "18": [
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "ESTELLER"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "GUANARE"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "PAPELON"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "SAN GENARO DE BOCONOITO"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "MONSEÑOR JOSE VICENTE DE UNDA"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "SAN RAFAEL DE ONOTO"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "SANTA  ROSALIA"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ARAURE"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "AGUA BLANCA"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "TUREN"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "PAEZ"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "GUANARITO"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "OSPINO"
+      }
+    ],
+    "19": [
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "CRUZ SALMERON ACOSTA"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "BENITEZ"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "RIBERO"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "VALDEZ"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "MEJIA"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "ARISMENDI"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "MARIÑO"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "LIBERTADOR"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "MONTES"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "CAJIGAL"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANDRE ELOY BLANCO"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "BERMUDEZ"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ANDRE MATA"
+      }
+    ],
+    "20": [
+      {
+        "cod_municipio_ine": "29",
+        "municipio_ine": "SAN JUDAS TADEO"
+      },
+      {
+        "cod_municipio_ine": "24",
+        "municipio_ine": "SEBORUCO"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "INDEPENDENCIA"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "FERNANDEZ FEO"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "JUNIN"
+      },
+      {
+        "cod_municipio_ine": "21",
+        "municipio_ine": "RAFAEL URDANETA"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "PANAMERICANO"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "JAUREGUI"
+      },
+      {
+        "cod_municipio_ine": "27",
+        "municipio_ine": "TORBES"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "LOBATERA"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "FRANCISCO DE MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "23",
+        "municipio_ine": "SAN CRISTOBAL"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "JOSE MARIA VARGAS"
+      },
+      {
+        "cod_municipio_ine": "25",
+        "municipio_ine": "SIMON RODRIGUEZ"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "CORDOBA"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "LIBERTADOR"
+      },
+      {
+        "cod_municipio_ine": "22",
+        "municipio_ine": "SAMUEL DARIO MALDONADO"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "MICHELENA"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "LIBERTAD"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "AYACUCHO"
+      },
+      {
+        "cod_municipio_ine": "28",
+        "municipio_ine": "URIBANTE"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "GUASIMOS"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANDRE BELLO"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "CARDENAS"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "GARCIA DE HEVIA"
+      },
+      {
+        "cod_municipio_ine": "26",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ANTONIO ROMULO COSTA"
+      },
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "PEDRO MARIA UREÑA"
+      }
+    ],
+    "21": [
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "MONTE CARMELO"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "JUAN VICENTE CAMPO ELIAS"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "URDANETA"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "JOSE FELIPE MARQUEZ CAÑIZALES"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "BOCONO"
+      },
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "VALERA"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "TRUJILLO"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "CARACHE"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "MOTATAN"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "ESCUQUE"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "LA CEIBA"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "PAMPAN"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "SAN RAFAEL DE CARVAJAL"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "CANDELARIA"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANDRE BELLO"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "RAFAEL RANGEL"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "PAMPANITO"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "SUCRE"
+      }
+    ],
+    "22": [
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "LA TRINIDAD"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "NIRGUA"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "VEROES"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "MANUEL MONGE"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "SAN FELIPE"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "COCOROTE"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ARISTIDES BASTIDAS"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "URACHICHE"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "INDEPENDENCIA"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "JOSE ANTONIO PAEZ"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "BRUZUAL"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "PEÑA"
+      }
+    ],
+    "23": [
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "INDIGENA BOLIVARIANO GUAJIRA"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "CATATUMBO"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "MARACAIBO"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "SANTA RITA"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "SAN FRANCISCO"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "MACHIQUES DE PERIJA"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "JESUS MARIA SEMPRUM"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "LAGUNILLAS"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "JESUS ENRIQUE LOSSADA"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "MARA"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "LA CAÑADA DE URDANETA"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "CABIMAS"
+      },
+      {
+        "cod_municipio_ine": "21",
+        "municipio_ine": "VALMORE RODRIGUEZ"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ALMIRANTE PADILLA"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "BARALT"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "FRANCISCO JAVIER PULGAR"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "ROSARIO DE PERIJA"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "COLON"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "SIMON BOLIVAR"
+      }
+    ],
+    "24": [
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "VARGAS"
+      }
+    ],
+    "01": [
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "LIBERTADOR"
+      }
+    ],
+    "02": [
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "AUTONOMO MANAPIARE"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "AUTONOMO RIO NEGRO"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "AUTONOMO AUTANA"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "AUTONOMO ATABAPO"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "AUTONOMO MAROA"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "AUTONOMO ATURES"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "AUTONOMO ALTO ORINOCO"
+      }
+    ],
+    "03": [
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ARAGUA"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "FERNANDO DE PENALVER"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "GUANTA"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "JOSE GREGORIO MONAGAS"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "MANUEL EZEQUIEL BRUZUAL"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "FRANCISCO DE MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "JUAN MANUEL CAJIGAL"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "PIRITU"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "FRANCISCO DEL CARMEN CARVAJAL"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "SANTA ANA"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANACO"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "SIMON BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "21",
+        "municipio_ine": "TURISTICO DIEGO BAUTISTA URBANEJA"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "SAN JUAN DE CAPISTRANO"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "SIMON RODRIGUEZ"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "PEDRO MARIA FREITES"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "JUAN ANTONIO SOTILLO"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "LIBERTAD"
+      },
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "SIR ARTHUR MC GREGOR"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "SAN JOSE DE GUANIPA"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "INDEPENDENCIA"
+      }
+    ],
+    "04": [
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "PAEZ"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "MUÑOZ"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "PEDRO CAMEJO"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "SAN FERNANDO"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "BIRUACA"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "ROMULO GALLEGOS"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ACHAGUAS"
+      }
+    ],
+    "05": [
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "SANTIAGO MARIÑO"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "TOVAR"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "SAN CASIMIRO"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "SANTOS MICHELENA"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "JOSE ANGEL LAMAS"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "JOSE FELIX RIBAS"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "LIBERTADOR"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "URDANETA"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "ZAMORA"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "FRANCISCO LINARES ALCANTARA"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "OCUMARE DE LA COSTA DE ORO"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "GIRARDOT"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "SAN SEBASTIAN"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "MARIO BRICEÑO IRAGORRY"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "JOSE RAFAEL REVENGA"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "CAMATAGUA"
+      }
+    ],
+    "06": [
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "ROJAS"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "EZEQUIEL ZAMORA"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "SOSA"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "ANDRE ELOY BLANCO"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ANTONIO JOSE DE SUCRE"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "ARISMENDI"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "BARINAS"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "OBISPOS"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ALBERTO ARVELO TORREALBA"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "PEDRAZA"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "CRUZ PAREDES"
+      }
+    ],
+    "07": [
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "PIAR"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "ROSCIO"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "SIFONTES"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "CEDEÑO"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "BOLIVARIANO ANGOSTURA"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "HERES"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "SUCRE"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "CARONI"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "PADRE PEDRO CHIEN"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "EL CALLAO"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "GRAN SABANA"
+      }
+    ],
+    "08": [
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "CARLOS ARVELO"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "LIBERTADOR"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "PUERTO CABELLO"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "SAN JOAQUIN"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "BEJUMA"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "LOS GUAYOS"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "JUAN JOSE MORA"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "SAN DIEGO"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "MONTALBAN"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "NAGUANAGUA"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "VALENCIA"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "GUACARA"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "DIEGO IBARRA"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "MIRANDA"
+      }
+    ],
+    "09": [
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANZOATEGUI"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "RICAURTE"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "ROMULO GALLEGOS"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "GIRARDOT"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "LIMA BLANCO"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "EZEQUIEL ZAMORA"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "TINACO"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "PAO DE SAN JUAN BAUTISTA"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "TINAQUILLO"
+      }
+    ]
+  },
+  "legacy": {
+    "code": 200,
+    "message": "lista Municipios...!",
+    "data": [
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "LIBERTADOR"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "AUTONOMO ATABAPO"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "AUTONOMO ATURES"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "AUTONOMO ALTO ORINOCO"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "AUTONOMO MAROA"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "AUTONOMO MANAPIARE"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "AUTONOMO RIO NEGRO"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "AUTONOMO AUTANA"
+      },
+      {
+        "cod_municipio_ine": "14",
+        "municipio_ine": "PIRITU"
+      },
+      {
+        "cod_municipio_ine": "09",
+        "municipio_ine": "JUAN MANUEL CAJIGAL"
+      },
+      {
+        "cod_municipio_ine": "05",
+        "municipio_ine": "FRANCISCO DE MIRANDA"
+      },
+      {
+        "cod_municipio_ine": "01",
+        "municipio_ine": "ANACO"
+      },
+      {
+        "cod_municipio_ine": "17",
+        "municipio_ine": "SANTA ANA"
+      },
+      {
+        "cod_municipio_ine": "04",
+        "municipio_ine": "FRANCISCO DEL CARMEN CARVAJAL"
+      },
+      {
+        "cod_municipio_ine": "21",
+        "municipio_ine": "TURISTICO DIEGO BAUTISTA URBANEJA"
+      },
+      {
+        "cod_municipio_ine": "03",
+        "municipio_ine": "FERNANDO DE PENALVER"
+      },
+      {
+        "cod_municipio_ine": "10",
+        "municipio_ine": "JOSE GREGORIO MONAGAS"
+      },
+      {
+        "cod_municipio_ine": "06",
+        "municipio_ine": "GUANTA"
+      },
+      {
+        "cod_municipio_ine": "12",
+        "municipio_ine": "MANUEL EZEQUIEL BRUZUAL"
+      },
+      {
+        "cod_municipio_ine": "18",
+        "municipio_ine": "SIMON BOLIVAR"
+      },
+      {
+        "cod_municipio_ine": "15",
+        "municipio_ine": "SAN JOSE DE GUANIPA"
+      },
+      {
+        "cod_municipio_ine": "11",
+        "municipio_ine": "LIBERTAD"
+      },
+      {
+        "cod_municipio_ine": "20",
+        "municipio_ine": "SIR ARTHUR MC GREGOR"
+      },
+      {
+        "cod_municipio_ine": "02",
+        "municipio_ine": "ARAGUA"
+      },
+      {
+        "cod_municipio_ine": "07",
+        "municipio_ine": "INDEPENDENCIA"
+      },
+      {
+        "cod_municipio_ine": "13",
+        "municipio_ine": "PEDRO MARIA FREITES"
+      },
+      {
+        "cod_municipio_ine": "16",
+        "municipio_ine": "SAN JUAN DE CAPISTRANO"
+      },
+      {
+        "cod_municipio_ine": "19",
+        "municipio_ine": "SIMON RODRIGUEZ"
+      },
+      {
+        "cod_municipio_ine": "08",
+        "municipio_ine": "JUAN ANTONIO SOTILLO"
+      }
+    ]
+  }
+}
